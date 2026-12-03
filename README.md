@@ -7,7 +7,7 @@
 **USDTpay.info** 是一个提供 USDT 兑换、虚拟信用卡及 API 接口服务的平台，主打 **3U 开卡、0 月费、2% 充值费率**，帮助用户将数字资产转换为可用于海外线上消费的虚拟卡余额。
 
 - 官方网站：https://usdtpay.info/
-- 🚀 [立即注册 USDTpay 虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+- 🚀 [立即注册 USDTpay 虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=AEGFHGKUJJDFGBDS)
 
 ---
 
@@ -45,7 +45,7 @@ USDTpay 提供了另一种支付思路：
 
 低成本开卡与无月费模式，适合有海外服务器续费、AI 软件订阅、广告费用支付等需求的用户了解和选择。
 
-👉 [注册 USDTpay，申请虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+👉 [注册 USDTpay，申请虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=AEGFHGKUJJDFGBDS)
 
 ---
 
@@ -215,7 +215,7 @@ Facebook Ads、Google Ads 和 TikTok Ads 是跨境电商及海外数字营销的
 
 访问 USDTpay 官方网站，完成账户注册及平台要求的相关验证。
 
-👉 [点击注册 USDTpay](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)
+👉 [点击注册 USDTpay](https://usdtpay.info/sign-in?action=create&referral=AEGFHGKUJJDFGBDS)
 
 ### 第二步：充值 USDT
 
@@ -300,7 +300,7 @@ USDTpay 提供了从数字资产兑换到虚拟信用卡消费的备选支付方
 
 官方网站：https://usdtpay.info/
 
-👉 **[立即注册 USDTpay，申请海外虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=ABPFTNNFURWBJQHQ)**
+👉 **[立即注册 USDTpay，申请海外虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=AEGFHGKUJJDFGBDS)**
 
 **USDTpay —— 从 VPS 服务器购买、AI 工具订阅到全球广告投放，让数字资产连接更多海外消费场景。**
 
