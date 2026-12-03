@@ -298,6 +298,9 @@ USDTpay 提供了从数字资产兑换到虚拟信用卡消费的备选支付方
 
 ### 🚀 立即开启 USDT 海外支付体验
 
+<img width="1536" height="1024" alt="1" src="https://github.com/user-attachments/assets/55bed11e-19d4-4d17-8ff6-599ff6239a4d" />
+
+
 官方网站：https://usdtpay.info/
 
 👉 **[立即注册 USDTpay，申请海外虚拟信用卡](https://usdtpay.info/sign-in?action=create&referral=AEGFHGKUJJDFGBDS)**
